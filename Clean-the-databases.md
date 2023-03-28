@@ -1,4 +1,4 @@
-After the databases have been created from the data in Rucio and the data generated from running the DDS toolkit, we have to extract information about the files. This was done in a number of steps:
+After the databases have been created from the data in Rucio and the data generated from running the DDS toolkit, we have to extract information about the files. This was done in a number of steps, but was run from a single code [link](https://github.com/PiotrYartsev/LDCS-dark-data-qualitative-analysis/blob/main/clean/run_add_cleaning_delete_all.py):
 
 # Removing test data [link](https://github.com/PiotrYartsev/LDCS-dark-data-qualitative-analysis/blob/main/clean/delete_test_all.py)
 It was discovered that the data belonging to the scope validation or scopes containing the word "test" were not accurate data reflecting the actual simulation process, so it was removed. 
