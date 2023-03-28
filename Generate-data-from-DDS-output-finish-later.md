@@ -1,0 +1,2 @@
+To generate the dataset we later use for finding and analyzing the duplicate files, we first have to extract this data from the output files of the DDS toolkit. While there were errors about the assigned scope for the files in the original data generated during the bachelor project, this could be fixed and a new version of the DDS toolkit could be run at Lund and Lund GRIDFTP. SLAC was only analyzed for files in the scope mc20, see the scope was set manually for it. 
+
