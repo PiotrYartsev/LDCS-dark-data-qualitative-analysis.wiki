@@ -1,4 +1,4 @@
-The first round of analysis was focused on looking at as many correlations as possible, to find a starting point for further research. 
+[link](https://github.com/PiotrYartsev/LDCS-dark-data-qualitative-analysis/tree/main/plot) The first round of analysis was focused on looking at as many correlations as possible, to find a starting point for further research. 
 
 # Generate timeframe
 One question that was interesting to research was when were these duplicate files generated. While this was studied more manually by looking at the plots showing all the duplicate files, a general understanding of when we see the first duplicate file  at a storage location and when it "end" (as the problem could still be ongoing for all that I know it's just the latest recorder duplicate file) 
